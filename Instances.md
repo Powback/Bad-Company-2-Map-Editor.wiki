@@ -6,7 +6,7 @@ Each Instance type requires different content. Press one of the instance types t
 * Entity.AreaGeometryEntityData
 * Entity.ObjectSet
 * Entity.PingPongRotationVisualTransformModifierData
-* Entity.ReferenceObjectData
+* [Entity.ReferenceObjectData](https://github.com/powback/Bad-Company-2-Map-Editor/wiki/Entity.ReferenceObjectData)
 * Entity.SequenceData
 * Entity.WorldObjectListData
 * GameSharedResources.AlternateSpawnEntityData
