@@ -1,6 +1,7 @@
 The Level/level.xml file is pretty much made up of instances, which is what we're primarily working with here. 
  
 Each Instance type requires different content. Press one of the instance types to see my research on it.
+Please note that this list is not complete. It's missing singleplayer content.
 
 #Instance types:
 * Entity.AreaGeometryEntityData
